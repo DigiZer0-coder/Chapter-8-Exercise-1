@@ -1,3 +1,9 @@
+/* Code File Name: Chapter-8-Exercise-1.cpp
+Programmer: Ja'Zion Taylor
+Due Date: Dec 6th, 2026
+Requirements: Write a modular program that accepts up 20 integer test scores in the range of 0 to 100 from the user and store them in an array. Report number of perfect scores entered in int main. Use a value returning countPerfect function. 
+*/
+
 #include <iostream>
 #include <string>
 using namespace std;
